@@ -1,2 +1,5 @@
-# touseef
-Digital visiting card — Touseef [cb:d26c1b90-15d3-44a3-b3c7-0eb80c0c0a5f]
+# Touseef — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/touseef/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
